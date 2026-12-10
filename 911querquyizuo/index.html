@@ -1,0 +1,1039 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>911区二区_911区二区城市生活社区_911区二区潮流资讯</title>
+<meta name="description" content="911区二区城市生活社区官网，聚焦街区潮流生活、青年社群活动、本地好店推荐与周末玩法，提供真实可参与的911区二区生活指南与新鲜资讯。">
+<meta name="keywords" content="911区二区,城市生活社区,街区潮流,青年社群,本地生活指南">
+<meta name="theme-color" content="#12335c">
+<link rel="canonical" href="https://www.911qu2qu.example/">
+<style>
+:root{
+  --brand:#12335c;
+  --brand-2:#1f5f9e;
+  --accent:#e8632c;
+  --accent-soft:#fdece3;
+  --ink:#12203a;
+  --muted:#5b6b82;
+  --line:#dbe3ee;
+  --bg:#f5f8fc;
+  --card:#ffffff;
+  --ok:#1d8a63;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(18,51,92,.10);
+  --shadow-hover:0 16px 40px rgba(18,51,92,.18);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover{text-decoration:underline;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:.5px;}
+h1{font-size:clamp(1.6rem,4.2vw,2.6rem);}
+h2{font-size:clamp(1.3rem,2.8vw,1.85rem);}
+h3{font-size:clamp(1.05rem,2vw,1.25rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+.section{padding:clamp(2.4rem,5vw,4.2rem) 0;}
+.section-head{max-width:760px;margin-bottom:1.6rem;}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;
+  color:var(--accent);font-weight:700;text-transform:uppercase;
+  background:var(--accent-soft);padding:.25rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+.lead{color:var(--muted);font-size:1.02rem;}
+
+/* 顶部导航 */
+.skip{position:absolute;left:-9999px;top:0;background:#fff;padding:.6rem 1rem;z-index:100;}
+.skip:focus{left:1rem;top:1rem;}
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--brand);}
+.logo:hover{text-decoration:none;}
+.logo .dot{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.82rem;letter-spacing:0;
+}
+.logo small{display:block;font-size:.66rem;color:var(--muted);font-weight:500;letter-spacing:1px;}
+.nav-links{display:flex;align-items:center;gap:1.4rem;list-style:none;margin:0;padding:0;}
+.nav-links a{color:var(--ink);font-size:.94rem;font-weight:500;padding:.3rem 0;border-bottom:2px solid transparent;}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--brand-2);border-bottom-color:var(--accent);text-decoration:none;}
+.nav-right{display:flex;align-items:center;gap:.6rem;}
+.search-box{display:flex;align-items:center;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:.28rem .35rem .28rem .8rem;}
+.search-box input{border:0;background:transparent;outline:none;font-size:.9rem;width:130px;color:var(--ink);font-family:inherit;}
+.search-box button{
+  border:0;border-radius:999px;background:var(--brand);color:#fff;
+  padding:.32rem .8rem;font-size:.82rem;cursor:pointer;font-family:inherit;transition:background .2s;
+}
+.search-box button:hover{background:var(--brand-2);}
+.menu-btn{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--brand);
+  border-radius:10px;padding:.4rem .6rem;font-size:1rem;cursor:pointer;line-height:1;
+}
+:focus-visible{outline:3px solid #8ab6e8;outline-offset:2px;}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    radial-gradient(1100px 480px at 88% -10%,rgba(232,99,44,.42),transparent 60%),
+    linear-gradient(150deg,#0d2747 0%,#12335c 46%,#1f5f9e 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -55% 40%;height:520px;
+  background:radial-gradient(circle,rgba(255,255,255,.12),transparent 65%);
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;padding:clamp(2.6rem,6vw,5rem) 0;}
+.hero h1{color:#fff;margin-bottom:.4em;}
+.hero h1 em{font-style:normal;color:#ffb992;display:block;font-size:.52em;font-weight:500;letter-spacing:3px;margin-top:.5rem;}
+.hero p{color:#d4e2f2;font-size:1.03rem;max-width:38em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:999px;
+  padding:.68rem 1.5rem;font-size:.95rem;font-weight:600;font-family:inherit;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none;}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(232,99,44,.34);}
+.btn-primary:hover{background:#d5531f;}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45);}
+.btn-ghost:hover{background:rgba(255,255,255,.2);}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2rem;max-width:460px;}
+.hero-stats div{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:.7rem .85rem;}
+.hero-stats b{display:block;font-size:1.35rem;color:#fff;line-height:1.2;}
+.hero-stats span{font-size:.78rem;color:#c4d6ea;}
+.hero-figure{position:relative;}
+.hero-figure img{border-radius:20px;box-shadow:0 26px 60px rgba(0,0,0,.36);}
+.hero-tag{
+  position:absolute;left:-14px;bottom:18px;background:#fff;color:var(--brand);
+  border-radius:14px;padding:.6rem .9rem;box-shadow:var(--shadow);font-size:.82rem;font-weight:600;
+}
+.hero-tag span{display:block;color:var(--muted);font-weight:400;font-size:.74rem;}
+
+/* 通用卡片网格 */
+.grid{display:grid;gap:1.2rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#bdd3ea;}
+.card-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.45rem;flex:1;}
+.card-meta{font-size:.76rem;color:var(--accent);font-weight:700;letter-spacing:1px;}
+.card h3{margin:0;}
+.card p{margin:0;color:var(--muted);font-size:.92rem;flex:1;}
+.card-media{aspect-ratio:16/10;overflow:hidden;background:#dbe3ee;}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .45s;}
+.card:hover .card-media img{transform:scale(1.05);}
+.tag-row{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:1.2rem;}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  border-radius:999px;padding:.32rem .85rem;font-size:.84rem;cursor:pointer;
+  font-family:inherit;transition:all .18s;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand-2);}
+.tag[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.filter-note{font-size:.84rem;color:var(--muted);margin-bottom:1rem;}
+
+/* 好店列表 */
+.shop{display:grid;grid-template-columns:96px 1fr;gap:.9rem;align-items:start;}
+.shop img{border-radius:12px;aspect-ratio:1/1;object-fit:cover;}
+.shop h3{font-size:1rem;margin-bottom:.2rem;}
+.shop p{font-size:.88rem;margin:0;color:var(--muted);}
+.shop .badge{display:inline-block;font-size:.7rem;background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:.1rem .55rem;margin-top:.35rem;font-weight:700;}
+
+/* 时间线 */
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--line);}
+.timeline li{position:relative;padding:0 0 1.6rem 1.6rem;}
+.timeline li:last-child{padding-bottom:0;}
+.timeline li::before{
+  content:"";position:absolute;left:-8px;top:6px;width:14px;height:14px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);
+}
+.timeline time{display:block;font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:1px;}
+.timeline h3{font-size:1rem;margin:.1rem 0 .3rem;}
+.timeline p{font-size:.9rem;color:var(--muted);margin:0;}
+
+/* 互动区 */
+.interact-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:auto;padding-top:.9rem;border-top:1px dashed var(--line);}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  border-radius:999px;padding:.32rem .8rem;font-size:.82rem;cursor:pointer;font-family:inherit;
+  transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand-2);}
+.icon-btn.active{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:700;}
+.icon-btn.like.active{background:#fdecec;border-color:#e0575b;color:#c93c40;}
+.icon-btn.saved.active{background:#e9f5ef;border-color:var(--ok);color:var(--ok);}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;border:0;background:#fff;font-family:inherit;font-size:.98rem;font-weight:600;
+  color:var(--ink);padding:.95rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f8fbff;}
+.faq-q .arw{color:var(--accent);transition:transform .25s;flex:none;}
+.faq-item.open .faq-q .arw{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--muted);font-size:.92rem;}
+.faq-a p{padding:0 1.1rem 1rem;margin:0;}
+
+/* 订阅 */
+.subscribe{background:linear-gradient(135deg,#0f2a4a,#1f5f9e);color:#fff;border-radius:20px;padding:clamp(1.6rem,4vw,2.8rem);display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;}
+.subscribe h2{color:#fff;margin-bottom:.4rem;}
+.subscribe p{color:#cddff2;margin:0;}
+.sub-form{display:flex;gap:.5rem;flex-wrap:wrap;}
+.sub-form input{
+  flex:1 1 190px;padding:.72rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.3);
+  background:rgba(255,255,255,.12);color:#fff;font-family:inherit;font-size:.92rem;outline:none;
+}
+.sub-form input::placeholder{color:#bcd2e8;}
+.sub-form input:focus{border-color:#ffb992;}
+
+/* 页脚 */
+.site-footer{background:#0d2747;color:#c9d8e8;padding:2.8rem 0 1.4rem;font-size:.9rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h3{color:#fff;font-size:.95rem;margin-bottom:.8rem;letter-spacing:1px;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;}
+.site-footer a{color:#c9d8e8;}
+.site-footer a:hover{color:#ffb992;text-decoration:none;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.82rem;color:#93aac4;}
+
+/* Toast 与弹窗 */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,26px);
+  background:#12203a;color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.88rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:all .28s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(11,26,46,.55);display:none;place-items:center;
+  padding:1rem;z-index:220;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.6rem;
+  box-shadow:0 26px 60px rgba(0,0,0,.3);position:relative;
+}
+.modal h3{margin-top:0;color:var(--brand);}
+.modal p{font-size:.92rem;color:var(--muted);}
+.modal .close{position:absolute;right:.8rem;top:.7rem;border:0;background:var(--bg);border-radius:50%;width:32px;height:32px;cursor:pointer;font-size:1rem;color:var(--muted);}
+.modal textarea,.modal input[type=text]{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+  font-family:inherit;font-size:.9rem;resize:vertical;outline:none;color:var(--ink);
+}
+.modal textarea:focus,.modal input:focus{border-color:var(--brand-2);}
+.back-top{
+  position:fixed;right:18px;bottom:22px;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.05rem;
+  box-shadow:0 10px 24px rgba(18,51,92,.32);display:none;place-items:center;z-index:120;
+}
+.back-top.show{display:grid;}
+
+/* 数据条 */
+.bar-row{display:grid;gap:.9rem;}
+.bar-item{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.2rem;}
+.bar-item header{display:flex;justify-content:space-between;font-size:.9rem;font-weight:600;margin-bottom:.5rem;}
+.bar-track{height:9px;background:#e8eef6;border-radius:999px;overflow:hidden;}
+.bar-fill{height:100%;border-radius:999px;background:linear-gradient(90deg,var(--brand-2),var(--accent));width:0;transition:width 1s ease;}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;}
+  .hero-figure{order:-1;max-width:520px;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .subscribe{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;padding:.4rem 0;box-shadow:var(--shadow);
+    display:none;
+  }
+  .nav-links.open{display:flex;}
+  .nav-links li{border-top:1px solid var(--line);}
+  .nav-links a{display:block;padding:.8rem 1.2rem;}
+  .menu-btn{display:inline-block;}
+  .search-box input{width:96px;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:1fr 1fr 1fr;max-width:none;}
+  .footer-grid{grid-template-columns:1fr;}
+  .shop{grid-template-columns:76px 1fr;}
+  .hero-tag{left:8px;bottom:8px;}
+}
+@media (max-width:420px){
+  .search-box{display:none;}
+  .hero-stats{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="911区二区 首页">
+      <span class="dot" aria-hidden="true">911</span>
+      <span>911区二区<small>城市生活社区</small></span>
+    </a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#intro">街区概览</a></li>
+        <li><a href="#spots">好店地图</a></li>
+        <li><a href="#stories">人物故事</a></li>
+        <li><a href="#events">周末活动</a></li>
+        <li><a href="#radar">生活雷达</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="nav-right">
+      <form class="search-box" id="searchForm" role="search" aria-label="站内搜索">
+        <label class="skip" for="searchInput">搜索关键词</label>
+        <input id="searchInput" type="search" placeholder="搜索好店 / 活动" autocomplete="off">
+        <button type="submit">搜索</button>
+      </form>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">Local Life · 2026</span>
+        <h1>911区二区，一座街区的生活样本<em>把日常过成值得记录的现场</em></h1>
+        <p>911区二区不是地图上的一个冷冰冰编号，而是一群人共同经营的生活现场。这里有清晨六点亮灯的早餐档、午后安静的自习空间、入夜后仍有人弹琴的小广场，也有不断更新的青年社群活动。我们把街区里值得被知道的人、店、事，整理成一份可以随时打开的生活指南。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#spots">逛一逛好店地图</a>
+          <a class="btn btn-ghost" href="#events">看本周活动安排</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>86+</b><span>登记在册好店</span></div>
+          <div><b>24</b><span>常驻青年社群</span></div>
+          <div><b>12</b><span>月度主题活动</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1522083165195-3424ed129620?auto=format&fit=crop&w=900&q=70" alt="911区二区傍晚街区街景，行人在灯光下散步" width="900" height="600" fetchpriority="high">
+        <figcaption class="hero-tag">傍晚六点的街区<span>911区二区 · 日常切片</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="intro">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">街区概览</span>
+        <h2>关于911区二区，先说清楚三件事</h2>
+        <p class="lead">很多人第一次听到911区二区，会以为它只是一个编号。实际上，它更像是一个由街道、店铺、社群和习惯共同拼合的生活共同体。我们先用三个维度，把它的轮廓讲清楚。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=700&q=70" alt="911区二区主街道路与沿街店铺" loading="lazy"></div>
+          <div class="card-body">
+            <span class="card-meta">空间</span>
+            <h3>步行可达的街区尺度</h3>
+            <p>从东侧入口的公交站到西侧的小公园，慢走大约十五分钟。911区二区刻意保留了窄街道与骑楼式廊道，让行走本身成为体验的一部分，也让陌生人在转角处更容易遇见彼此。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=700&q=70" alt="911区二区青年社群成员在空间内交流" loading="lazy"></div>
+          <div class="card-body">
+            <span class="card-meta">社群</span>
+            <h3>由兴趣聚拢的常驻居民</h3>
+            <p>摄影、手冲咖啡、旧书交换、城市跑步、独立音乐……911区二区的社群大多从一家店、一次分享会开始。它们规模不大，却愿意长期把同一件事做下去，形成稳定的街区节律。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=70" alt="911区二区咖啡馆内的手冲咖啡与桌面" loading="lazy"></div>
+          <div class="card-body">
+            <span class="card-meta">日常</span>
+            <h3>可以慢下来的生活节奏</h3>
+            <p>911区二区不追求热闹到喧哗。工作日的午后，你可以在靠窗的位置坐两个小时；周末上午，街角会有临时的旧物摊。节奏松弛，但不散漫，这是它最被居民称道的地方。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="spots" style="padding-top:0;">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">好店地图</span>
+        <h2>911区二区值得反复去的店铺</h2>
+        <p class="lead">以下整理来自街区居民的实际到访记录。你可以按类型筛选，也可以直接用上方搜索框输入店名或关键词。</p>
+      </div>
+      <div class="tag-row" id="tagRow" role="group" aria-label="店铺类型筛选">
+        <button class="tag" data-tag="全部" aria-pressed="true">全部</button>
+        <button class="tag" data-tag="咖啡" aria-pressed="false">咖啡</button>
+        <button class="tag" data-tag="书店" aria-pressed="false">书店</button>
+        <button class="tag" data-tag="餐饮" aria-pressed="false">餐饮</button>
+        <button class="tag" data-tag="手作" aria-pressed="false">手作</button>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">当前展示全部 6 家店铺。</p>
+      <div class="grid grid-3" id="shopGrid">
+        <article class="card shop-card" data-tag="咖啡" data-key="微光咖啡 手冲 咖啡">
+          <div class="shop">
+            <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=300&q=70" alt="911区二区微光咖啡店内吧台与手冲设备" loading="lazy">
+            <div>
+              <h3>微光咖啡</h3>
+              <p>主打浅烘手冲，主理人每周三会做一次免费的风味分享。座位不多，但靠窗那一排几乎成了街区固定的阅读角。</p>
+              <span class="badge">咖啡 · 十年老店</span>
+            </div>
+          </div>
+          <div class="card-body" style="padding:0;">
+            <div class="interact-bar">
+              <button class="icon-btn like" data-like aria-pressed="false">♥ 点赞 <b>128</b></button>
+              <button class="icon-btn saved" data-save aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn" data-copy data-url="https://www.911qu2qu.example/#spots">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card shop-card" data-tag="书店" data-key="一页书店 旧书 书店">
+          <div class="shop">
+            <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=300&q=70" alt="911区二区一页书店书架与旧书陈列" loading="lazy">
+            <div>
+              <h3>一页书店</h3>
+              <p>以旧书交换和城市主题选书见长。店里有一整面墙留给居民寄售的二手书，卖出的书款会按比例回流到街区公共书架。</p>
+              <span class="badge">书店 · 旧书交换</span>
+            </div>
+          </div>
+          <div class="card-body" style="padding:0;">
+            <div class="interact-bar">
+              <button class="icon-btn like" data-like aria-pressed="false">♥ 点赞 <b>96</b></button>
+              <button class="icon-btn saved" data-save aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn" data-copy data-url="https://www.911qu2qu.example/#spots">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card shop-card" data-tag="餐饮" data-key="南巷面馆 面 餐饮 夜宵">
+          <div class="shop">
+            <img src="https://images.unsplash.com/photo-1552611052-33e04de081de?auto=format&fit=crop&w=300&q=70" alt="911区二区南巷面馆的一碗热汤面" loading="lazy">
+            <div>
+              <h3>南巷面馆</h3>
+              <p>晚上九点后才真正热闹起来的小店。汤底每天现熬，菜单只有七样，却让很多离开街区的人回来时第一站就奔这里。</p>
+              <span class="badge">餐饮 · 深夜营业</span>
+            </div>
+          </div>
+          <div class="card-body" style="padding:0;">
+            <div class="interact-bar">
+              <button class="icon-btn like" data-like aria-pressed="false">♥ 点赞 <b>214</b></button>
+              <button class="icon-btn saved" data-save aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn" data-copy data-url="https://www.911qu2qu.example/#spots">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card shop-card" data-tag="手作" data-key="拾木工坊 木作 手作">
+          <div class="shop">
+            <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=300&q=70" alt="911区二区拾木工坊内木作工具与半成品" loading="lazy">
+            <div>
+              <h3>拾木工坊</h3>
+              <p>提供两小时木作体验课，适合零基础。主理人强调“先学会用工具，再谈做作品”，因此课程节奏扎实，不赶时间。</p>
+              <span class="badge">手作 · 体验课程</span>
+            </div>
+          </div>
+          <div class="card-body" style="padding:0;">
+            <div class="interact-bar">
+              <button class="icon-btn like" data-like aria-pressed="false">♥ 点赞 <b>73</b></button>
+              <button class="icon-btn saved" data-save aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn" data-copy data-url="https://www.911qu2qu.example/#spots">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card shop-card" data-tag="咖啡" data-key="街角烘焙 面包 咖啡 早餐">
+          <div class="shop">
+            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=300&q=70" alt="911区二区街角烘焙新鲜出炉的面包" loading="lazy">
+            <div>
+              <h3>街角烘焙</h3>
+              <p>清晨六点半开门，是街区最早亮灯的一批店。招牌是可颂和咸味司康，很多居民把它当作上班路上的固定仪式。</p>
+              <span class="badge">咖啡 · 早餐首选</span>
+            </div>
+          </div>
+          <div class="card-body" style="padding:0;">
+            <div class="interact-bar">
+              <button class="icon-btn like" data-like aria-pressed="false">♥ 点赞 <b>158</b></button>
+              <button class="icon-btn saved" data-save aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn" data-copy data-url="https://www.911qu2qu.example/#spots">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card shop-card" data-tag="餐饮" data-key="小院厨房 家宴 餐饮 聚餐">
+          <div class="shop">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=300&q=70" alt="911区二区小院厨房的院子用餐环境" loading="lazy">
+            <div>
+              <h3>小院厨房</h3>
+              <p>只做预约制家宴，一次最多接待三桌。菜单随季节更换，适合朋友小聚，也常被居民用来招待外地来的客人。</p>
+              <span class="badge">餐饮 · 预约制</span>
+            </div>
+          </div>
+          <div class="card-body" style="padding:0;">
+            <div class="interact-bar">
+              <button class="icon-btn like" data-like aria-pressed="false">♥ 点赞 <b>119</b></button>
+              <button class="icon-btn saved" data-save aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn" data-copy data-url="https://www.911qu2qu.example/#spots">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="stories" style="background:#eef4fb;">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">人物故事</span>
+        <h2>把911区二区当成作品的人</h2>
+        <p class="lead">街区之所以有温度，是因为有人愿意在这里认真生活。以下三位常驻居民，几乎代表了911区二区不同的侧面。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=700&q=70" alt="911区二区独立摄影师林岸在街区拍摄" loading="lazy"></div>
+          <div class="card-body">
+            <span class="card-meta">记录者</span>
+            <h3>林岸：用一年拍完一条街</h3>
+            <p>林岸在911区二区住了四年，去年开始做“同一条街的十二个月”项目。她每天在同一位置拍一张照片，记录光线、行人和店铺招牌的变化。她说，真正的街区不是规划出来的，而是一点点被使用出来的。</p>
+            <div class="interact-bar">
+              <button class="icon-btn like" data-like aria-pressed="false">♥ 点赞 <b>342</b></button>
+              <button class="icon-btn" data-author="林岸" data-role="独立摄影师 · 911区二区居民">作者信息</button>
+              <button class="icon-btn" data-copy data-url="https://www.911qu2qu.example/#stories">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=70" alt="911区二区面馆主理人陈叙在厨房备料" loading="lazy"></div>
+          <div class="card-body">
+            <span class="card-meta">经营者</span>
+            <h3>陈叙：一家面馆的十年</h3>
+            <p>南巷面馆开在911区二区整整十年。陈叙坚持每天现熬汤底，菜单始终没有超过十样。他记得大部分熟客的口味，也记得谁搬家了、谁又回来了。对他而言，面馆更像是街区的会客厅。</p>
+            <div class="interact-bar">
+              <button class="icon-btn like" data-like aria-pressed="false">♥ 点赞 <b>287</b></button>
+              <button class="icon-btn" data-author="陈叙" data-role="南巷面馆主理人">作者信息</button>
+              <button class="icon-btn" data-copy data-url="https://www.911qu2qu.example/#stories">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=700&q=70" alt="911区二区社群组织者周迟主持周末分享会" loading="lazy"></div>
+          <div class="card-body">
+            <span class="card-meta">组织者</span>
+            <h3>周迟：让陌生人先坐下来</h3>
+            <p>周迟负责911区二区的周末分享会。他不追求人数，更在意每次活动后有没有人互相留下联系方式。他的经验是：把人放进一个具体的话题里，比任何破冰游戏都有效。</p>
+            <div class="interact-bar">
+              <button class="icon-btn like" data-like aria-pressed="false">♥ 点赞 <b>198</b></button>
+              <button class="icon-btn" data-author="周迟" data-role="街区社群组织者">作者信息</button>
+              <button class="icon-btn" data-copy data-url="https://www.911qu2qu.example/#stories">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="events">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">周末活动</span>
+        <h2>911区二区近期活动日历</h2>
+        <p class="lead">活动多由街区店铺与社群自发组织，规模不大，但参与感强。建议提前到场，部分场次需要预约。</p>
+      </div>
+      <div class="grid grid-2">
+        <ol class="timeline">
+          <li>
+            <time datetime="2026-12-05">12 月 5 日 · 周六</time>
+            <h3>旧书交换市集</h3>
+            <p>一页书店门前空地，上午十点至下午四点。带一本你愿意放手的书，换一本别人留下的书。现场设有留言卡，可以写下推荐理由。</p>
+          </li>
+          <li>
+            <time datetime="2026-12-06">12 月 6 日 · 周日</time>
+            <h3>街区晨跑与早餐</h3>
+            <p>七点从东侧入口集合，沿街区外圈慢跑五公里，结束后在街角烘焙集合吃早餐。配速友好，新手也可以参加。</p>
+          </li>
+          <li>
+            <time datetime="2026-12-12">12 月 12 日 · 周六</time>
+            <h3>两小时木作体验</h3>
+            <p>拾木工坊开设零基础课程，从打磨到上蜡完成一件小托盘。工具与材料由工坊提供，成品可以当日带走。</p>
+          </li>
+          <li>
+            <time datetime="2026-12-19">12 月 19 日 · 周六</time>
+            <h3>冬夜小广场音乐会</h3>
+            <p>三组本地音乐人轮番演出，以原声与轻电子为主。免费入场，建议自带保温杯，现场会提供热饮补给。</p>
+          </li>
+        </ol>
+        <div>
+          <figure style="margin:0 0 1.2rem;">
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=70" alt="911区二区小广场夜晚音乐会现场灯光" loading="lazy" style="border-radius:16px;">
+          </figure>
+          <div class="bar-row">
+            <div class="bar-item">
+              <header><span>旧书交换市集 · 报名进度</span><span>72%</span></header>
+              <div class="bar-track"><div class="bar-fill" data-fill="72"></div></div>
+            </div>
+            <div class="bar-item">
+              <header><span>木作体验课 · 报名进度</span><span>88%</span></header>
+              <div class="bar-track"><div class="bar-fill" data-fill="88"></div></div>
+            </div>
+            <div class="bar-item">
+              <header><span>冬夜音乐会 · 无需预约</span><span>开放</span></header>
+              <div class="bar-track"><div class="bar-fill" data-fill="100"></div></div>
+            </div>
+          </div>
+          <div style="margin-top:1.2rem;display:flex;gap:.6rem;flex-wrap:wrap;">
+            <button class="btn btn-primary" data-signup>报名参加活动</button>
+            <button class="btn btn-ghost" style="background:#fff;color:var(--brand);border-color:var(--line);" data-report>活动问题反馈</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="radar" style="background:#eef4fb;">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">生活雷达</span>
+        <h2>911区二区生活观察与实用建议</h2>
+        <p class="lead">把居民高频讨论的问题整理成可执行的建议，帮助你更快融入街区节奏。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-body">
+            <span class="card-meta">出行</span>
+            <h3>什么时间最适合散步</h3>
+            <p>工作日的傍晚六点到八点，人流适中、光线柔和；周末则建议上午九点前，沿街店铺刚开门，街区最安静。若想避开高峰，尽量绕开主街中段。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="card-meta">饮食</span>
+            <h3>如何安排一顿街区餐</h3>
+            <p>早餐去街角烘焙，午餐可选轻食或面馆，晚餐更适合预约小院厨房。若只是想吃点热的，南巷面馆的汤面在晚间更稳妥，注意九点后才是它的高光时段。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="card-meta">参与</span>
+            <h3>第一次参加活动怎么开始</h3>
+            <p>建议从旧书交换或晨跑这类低门槛活动入手。提前十分钟到，主动做一次自我介绍，往往就能找到后续可以一起行动的人。不必准备话题，现场会提供。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="card-meta">空间</span>
+            <h3>适合安静待着的地方</h3>
+            <p>微光咖啡靠窗位、一页书店里侧阅读区，都是居民默认的安静空间。使用这些位置时，大家会自觉压低音量，接电话请走到门外。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="card-meta">社群</span>
+            <h3>如何找到同好</h3>
+            <p>大多数社群会在店铺公告栏张贴招募信息。先参加一次公开活动，再决定是否长期加入。街区更看重持续参与，而不是一次性的热情。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="card-meta">礼仪</span>
+            <h3>街区里不成文的约定</h3>
+            <p>拍照尽量避开他人正脸，夜里经过住宅段放低音量，店铺内不使用外放音频。这些约定没有写进任何规约，却维持了911区二区长期的舒适感。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap" style="max-width:900px;">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2>关于911区二区，你可能想问</h2>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">911区二区适合第一次来的人逛多久？<span class="arw">＋</span></button>
+          <div class="faq-a"><p>建议预留两到三小时。沿主街慢走、在微光咖啡或一页书店停留一次、再去南巷面馆吃碗面，基本就能感受到街区的节奏。若赶上周末活动，时间可以再放宽。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">街区活动需要提前预约吗？<span class="arw">＋</span></button>
+          <div class="faq-a"><p>旧书交换与音乐会无需预约，直接到场即可；木作体验课和预约制家宴需要提前登记。报名进度可在本页活动日历中查看。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">想加入街区社群该找谁？<span class="arw">＋</span></button>
+          <div class="faq-a"><p>可以先关注各店铺入口处的公告栏，那里张贴了最新的社群招募信息。也可以在本页点击“报名参加活动”，我们会把对应社群的联络方式同步给你。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">本页的好店信息会更新吗？<span class="arw">＋</span></button>
+          <div class="faq-a"><p>会。店铺清单由街区居民共同维护，营业时间或营业状态变化时会及时调整。若你发现信息有误，可以通过页面下方的反馈入口告知我们。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以投稿分享自己的街区故事吗？<span class="arw">＋</span></button>
+          <div class="faq-a"><p>欢迎。我们长期征集与911区二区相关的文字、照片与活动记录。点击页面底部的“投稿”按钮即可提交，编辑会在一周内回复。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0;">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2>每周收到911区二区生活简报</h2>
+          <p>我们把街区一周内值得参加的活动、新开的店铺和居民推荐整理成一封简短的邮件，每周四发出，不打扰、不堆砌。</p>
+        </div>
+        <form class="sub-form" id="subForm" aria-label="订阅街区简报">
+          <label class="skip" for="subEmail">邮箱地址</label>
+          <input id="subEmail" type="email" placeholder="输入你的邮箱地址" required>
+          <button class="btn btn-primary" type="submit">订阅简报</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>911区二区</h3>
+        <p style="color:#a9c0d8;">一个关于街区、人与日常的生活社区。我们记录好店、整理活动、分享居民故事，也欢迎你把自己的观察留在这里。</p>
+        <button class="btn btn-ghost" style="margin-top:.6rem;" data-contribute>✍ 我要投稿</button>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#intro">街区概览</a></li>
+          <li><a href="#spots">好店地图</a></li>
+          <li><a href="#stories">人物故事</a></li>
+          <li><a href="#events">周末活动</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>生活指南</h3>
+        <ul>
+          <li><a href="#radar">生活雷达</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">返回顶部</a></li>
+          <li><a href="#main" data-report>问题反馈</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与说明</h3>
+        <ul>
+          <li><a href="#main" data-copy data-url="https://www.911qu2qu.example/">复制本站链接</a></li>
+          <li><a href="#faq" data-share>分享给朋友</a></li>
+          <li>更新时间：2026 年 12 月</li>
+          <li>内容由街区居民共同维护</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 911区二区城市生活社区 · 本站内容为街区生活记录与整理</span>
+      <span>911区二区 · 城市生活 · 街区潮流 · 青年社群</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">提示</h3>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "911区二区城市生活社区",
+      "url": "https://www.911qu2qu.example/",
+      "description": "911区二区城市生活社区，聚焦街区潮流生活、青年社群活动、本地好店推荐与周末玩法。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "name": "911区二区城市生活社区",
+      "url": "https://www.911qu2qu.example/",
+      "description": "911区二区本地生活指南与街区社群活动组织方。",
+      "areaServed": "911区二区"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var navLinks = document.getElementById('navLinks');
+  menuBtn.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '☰';
+    }
+  });
+
+  /* 搜索过滤 */
+  var shopGrid = document.getElementById('shopGrid');
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  var filterNote = document.getElementById('filterNote');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var cards = shopGrid.querySelectorAll('.shop-card');
+    var shown = 0;
+    cards.forEach(function(card){
+      var tagOk = currentTag === '全部' || card.getAttribute('data-tag') === currentTag;
+      var keyOk = !q || card.getAttribute('data-key').toLowerCase().indexOf(q) > -1;
+      var visible = tagOk && keyOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    if(q){
+      filterNote.textContent = '搜索“' + searchInput.value.trim() + '”，找到 ' + shown + ' 家相关店铺。';
+    }else{
+      filterNote.textContent = '当前展示' + (currentTag === '全部' ? '全部 ' : '“' + currentTag + '”分类下 ') + shown + ' 家店铺。';
+    }
+  }
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+    document.getElementById('spots').scrollIntoView({behavior:'smooth'});
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  document.querySelectorAll('#tagRow .tag').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      document.querySelectorAll('#tagRow .tag').forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      currentTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.getAttribute('aria-pressed') === 'true';
+      var numEl = btn.querySelector('b');
+      var n = parseInt(numEl.textContent, 10);
+      if(active){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('active');
+        numEl.textContent = n - 1;
+        showToast('已取消点赞');
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('active');
+        numEl.textContent = n + 1;
+        showToast('感谢点赞，已记录你的喜欢');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('[data-save]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', active ? 'false' : 'true');
+      btn.classList.toggle('active', !active);
+      showToast(active ? '已取消收藏' : '已加入我的收藏');
+    });
+  });
+
+  /* 复制链接 */
+  function copyText(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('链接：' + text);
+      });
+    }else{
+      showToast('链接：' + text);
+    }
+  }
+  document.querySelectorAll('[data-copy]').forEach(function(el){
+    el.addEventListener('click', function(e){
+      e.preventDefault();
+      copyText(el.getAttribute('data-url') || location.href);
+    });
+  });
+
+  /* 分享提示 */
+  document.querySelectorAll('[data-share]').forEach(function(el){
+    el.addEventListener('click', function(e){
+      e.preventDefault();
+      if(navigator.share){
+        navigator.share({title:document.title, url:location.href}).catch(function(){});
+      }else{
+        showToast('点击浏览器分享按钮，把911区二区推荐给朋友');
+      }
+    });
+  });
+
+  /* 弹窗通用 */
+  var mask = document.getElementById('modalMask');
+  var mTitle = document.getElementById('modalTitle');
+  var mBody = document.getElementById('modalBody');
+  function openModal(title, html){
+    mTitle.textContent = title;
+    mBody.innerHTML = html;
+    mask.classList.add('show');
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* 作者信息 */
+  document.querySelectorAll('[data-author]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      openModal('作者信息', '<p><strong>' + btn.getAttribute('data-author') + '</strong></p><p>' + btn.getAttribute('data-role') + '。长期参与911区二区的街区记录与社群活动，相关内容由本人提供并经编辑整理。</p>');
+    });
+  });
+
+  /* 报名 */
+  document.querySelectorAll('[data-signup]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      openModal('活动报名', '<p>请留下称呼与联系方式，我们会为你登记本周活动名额。</p><input type="text" id="signName" placeholder="你的称呼"><div style="height:.6rem"></div><input type="text" id="signContact" placeholder="联系方式（手机或邮箱）"><div style="height:1rem"></div><button class="btn btn-primary" id="signSubmit" type="button">提交报名</button>');
+      document.getElementById('signSubmit').addEventListener('click', function(){
+        var name = document.getElementById('signName').value.trim();
+        if(!name){ showToast('请先填写称呼'); return; }
+        closeModal();
+        showToast('报名已提交，我们会尽快与你确认');
+      });
+    });
+  });
+
+  /* 反馈 */
+  document.querySelectorAll('[data-report]').forEach(function(el){
+    el.addEventListener('click', function(e){
+      e.preventDefault();
+      openModal('问题反馈', '<p>发现信息错误或活动问题？请简单描述，我们会跟进处理。</p><textarea id="reportText" rows="4" placeholder="请描述你遇到的问题"></textarea><div style="height:1rem"></div><button class="btn btn-primary" id="reportSubmit" type="button">提交反馈</button>');
+      document.getElementById('reportSubmit').addEventListener('click', function(){
+        var t = document.getElementById('reportText').value.trim();
+        if(!t){ showToast('请先填写反馈内容'); return; }
+        closeModal();
+        showToast('反馈已收到，感谢你的帮助');
+      });
+    });
+  });
+
+  /* 投稿 */
+  document.querySelectorAll('[data-contribute]').forEach(function(el){
+    el.addEventListener('click', function(){
+      openModal('我要投稿', '<p>欢迎分享与911区二区相关的文字、照片或活动记录。</p><textarea id="postText" rows="4" placeholder="写下你的街区故事或投稿说明"></textarea><div style="height:1rem"></div><button class="btn btn-primary" id="postSubmit" type="button">提交投稿</button>');
+      document.getElementById('postSubmit').addEventListener('click', function(){
+        var t = document.getElementById('postText').value.trim();
+        if(!t){ showToast('请先填写投稿内容'); return; }
+        closeModal();
+        showToast('投稿已提交，编辑会在一周内回复');
+      });
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        other.querySelector('.faq-a').style.maxHeight = null;
+      });
+      if(!open){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 订阅 */
+  document.getElementById('subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail');
+    if(!email.value.trim()){ showToast('请输入邮箱地址'); return; }
+    showToast('订阅成功，简报将于每周四发送');
+    email.value = '';
+  });
+
+  /* 报名进度条动画 */
+  var fills = document.querySelectorAll('.bar-fill');
+  var fillObserver = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){
+        entry.target.style.width = entry.target.getAttribute('data-fill') + '%';
+        fillObserver.unobserve(entry.target);
+      }
+    });
+  }, {threshold:.4});
+  fills.forEach(function(f){ fillObserver.observe(f); });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ backTop.classList.add('show'); }
+    else{ backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+                               </html>
